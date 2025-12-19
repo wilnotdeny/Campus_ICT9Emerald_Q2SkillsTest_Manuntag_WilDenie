@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>INDEX.HTML</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="styles.css" rel="stylesheet">
+
+</head>
+<style>
+    body {
+        background-image: url(ANGELES.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    
+
+    }
+
+    .form-container{
+			background-color: #ffffff;
+			padding: 20px 30px;
+			border-radius: 10px;
+			width: 80%;
+			max-width: 200%;
+			color: #313131;
+			margin:auto;
+            opacity: .5;
+            box-shadow: 10px 10px 8px #888888;
+		}
+
+    label{
+			margin: 10px 0 5px;
+		}
+		input,select,textarea,button{
+			width: 100%;
+			padding: 8px;
+			border: 3px solid #6D94C5;
+			border-radius: 5px;
+			font-size: 20px;
+			align-items: center;
+		}
+		.option-label{
+			display: inline-flex;
+			align-items: center;
+			margin-right: 10px;
+			font-weight: normal;
+		}
+		.option-label input{
+			margin-right: 5px;
+			width: auto;
+		}
+		input[type="submit"],
+		button{
+			background: #34699A ;
+			color: white;
+			cursor: pointer;
+			border: none;
+			transition: background 0.3s;
+		}
+		input[type="submit"]:hover,
+		button{
+			background: #113F67;
+		}
+		.form-buttons{
+			display: flex;
+			justify-content: space-between;
+			gap: 10px;
+		}
+
+    img {
+        border-radius: 50%;
+    }
+
+    .dropbtn {
+        background-color: #434343;
+        color: white;
+        padding: 16px;
+        font-size: 16px;
+        border: none;
+        cursor: pointer;
+    }
+
+    .dropdown {
+        position: relative;
+        display: inline-block;
+    }
+
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        right: 0;
+        background-color: #f9f9f9;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+        z-index: 1;
+    }
+
+    .dropdown-content a {
+        color: black;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+    }
+
+    .dropdown-content a:hover {
+        background-color: #f1f1f1;
+    }
+
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+
+    .dropdown:hover .dropbtn {
+        background-color: #8d8d8d;
+    }
+</style>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="logs.png" alt="logo" height="50px" width=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" target="_self">Enroll</a>
+                    </li>
+                    
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="text" placeholder="Search">
+                    <button class="btn btn-primary" type="button">Search</button>
+                </form>
+
+                <div class="dropdown" style="float:right;">
+                    <button class="dropbtn">Dropdown
+                    </button>
+                    <div class="dropdown-content">
+                        <a class="nav-link" href="index.html" target="_self">Enroll</a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="form-container">
+			<h2>OBMC ENROLLMENT FORM</h2>
+			<h3> If you are interested in applying, please fill this form.</h3>
+		
+			<form>
+				<label for="text">First Name:</label>
+				<br>
+				<input type="text" name="text">
+                <br>
+                <br>
+				
+
+				<label for="text">Last Name:</label>
+				<br>
+				<input type="text" name="text">
+				<br>
+
+                <br>
+
+				<label for="dropdown">Birth date:</label>
+				<br>
+                 <input type="date" id="birthday" name="birthday">
+                
+            
+
+				<br>
+
+				<label>Gender:</label>
+				<br>
+				<label class="option-label"><input type="radio" id="option1" name="radio" value="Female">Female</label>
+				<label class="option-label"><input type="radio" id="option2" name="radio" value="Male">Male</label>
+				<br>
+
+               <label for="dropdown">Grade Level:</label>
+				<br>
+				<select id="dropdown" name="Grade Level">
+					<option value="option1"></option>
+					<option value="option2">Grade 7</option>
+					<option value="option3">Grade 8</option>
+					<option value="option4">Grade 9</option>
+					<option value="option5">Grade 10</option>
+				</select>
+                
+				<br>
+                <label for="text">Contact Number</label>
+				<br>
+				<input type="text" name="text">
+
+                <br>
+                <h1> Other Information</h1>
+                <h5>Modes of learning</h5>
+                
+                <label class="option-label"><input type="radio" id="option1" name="radio" value="Online">Online</label>
+				<label class="option-label"><input type="radio" id="option2" name="radio" value="Face">Face to Face</label>
+
+
+
+
+		
+				<br>
+				<br>
+			<div class="form-buttons">
+				<input type="SUBMIT" value="SUBMIT">
+			</div>
+
+
+			</form>
+	</div>
+
+</body>
+
+</html>
